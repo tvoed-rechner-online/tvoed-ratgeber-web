@@ -1,0 +1,1 @@
+{"name":"tvoed-ratgeber-web","version":"1.0.0","private":true,"scripts":{"start":"node server.js","build":"echo static site ready"},"engines":{"node":">=18"}}
